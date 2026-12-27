@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { StageNavigator } from "../components/StageNavigator";
 import Stage1Practice from "../learn/Stage1Practice";
 // Practice page screen
 export default function PracticePage() {
   return (
-    <main className="practice-screen min-h-screen text-white">
-      <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl flex-col px-5 py-5 sm:px-8 sm:py-7 lg:px-10">
+    <main className="practice-screen min-h-svh pb-28 text-white">
+      <div className="relative z-10 mx-auto flex min-h-[calc(100svh-7rem)] max-w-7xl flex-col px-5 py-5 sm:px-8 sm:py-7 lg:px-10">
         <header className="relative z-10 mb-6 flex items-center justify-between gap-4">
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.28em] text-cyan-100/80">
@@ -27,6 +28,7 @@ export default function PracticePage() {
           <Stage1Practice />
         </div>
       </div>
+      <StageNavigator currentStage="Practice" />
     </main>
   );
 }

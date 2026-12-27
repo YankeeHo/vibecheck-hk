@@ -4,7 +4,7 @@
   min-height: 100vh;
   background: radial-gradient(ellipse at 35% 35%, #251925 0%, #101014 65%);
   color: var(--cream);
-  padding: 24px max(20px, calc((100vw - 1160px) / 2)) 32px;
+  padding: 24px max(20px, calc((100vw - 1160px) / 2)) 112px;
   font-family: Arial, "PingFang TC", sans-serif;
 }
 .header {

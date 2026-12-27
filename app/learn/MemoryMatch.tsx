@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useReducer, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import catalog from "../data/proverbs.json";
+import { StageNavigator } from "../components/StageNavigator";
 import {
   createCards,
   gameReducer,
@@ -359,6 +360,7 @@ export default function MemoryMatch() {
       <footer className={styles.footer}>
         OLD WISDOM. GOOD MEMORY. <span>香港嘅故事，由你接落去。</span>
       </footer>
+      <StageNavigator currentStage="Learn" />
     </main>
   );
 }

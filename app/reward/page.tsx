@@ -1,8 +1,9 @@
 import { RewardStage } from "../components/RewardStage";
+import { StageNavigator } from "../components/StageNavigator";
 
 export default function RewardPage() {
   return (
-    <main className="reward-screen min-h-screen px-5 py-8 text-white">
+    <main className="reward-screen min-h-screen px-5 pb-28 pt-8 text-white">
       <div className="mx-auto max-w-5xl">
         <header className="mb-8 border-b border-cyan-100/25 pb-5">
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-100">Stage 3 · The keepsake</p>
@@ -11,6 +12,7 @@ export default function RewardPage() {
         </header>
         <RewardStage />
       </div>
+      <StageNavigator currentStage="Reward" />
     </main>
   );
 }
